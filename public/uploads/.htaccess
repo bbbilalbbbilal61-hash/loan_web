@@ -1,0 +1,11 @@
+# Protect upload directory
+<FilesMatch "\.(php|phtml|php3|php4|php5|php7|phps|phar|htaccess)$">
+    Order Allow,Deny
+    Deny from all
+</FilesMatch>
+
+# Allow image files only
+<FilesMatch "\.(jpg|jpeg|png|gif|svg|pdf)$">
+    Order Allow,Deny
+    Allow from all
+</FilesMatch>

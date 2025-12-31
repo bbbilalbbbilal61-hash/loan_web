@@ -1,0 +1,35 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(php test-db.php:*)",
+      "Bash(dir:*)",
+      "Bash(findstr:*)",
+      "Bash(ls:*)",
+      "Bash(wc:*)",
+      "Bash(grep:*)",
+      "Bash(php migrate.php:*)",
+      "Bash(php -S:*)",
+      "Bash(curl:*)",
+      "Bash(if not exist \"public\\\\assets\\\\images\" mkdir \"public\\\\assets\\\\images\")",
+      "Bash(php update-logo.php:*)",
+      "Bash(php:*)",
+      "Bash(if not exist \"E:\\\\loan_web_app\\\\assets\" mkdir \"E:\\\\loan_web_app\\\\assets\")",
+      "Bash(if not exist \"E:\\\\loan_web_app\\\\uploads\" mkdir \"E:\\\\loan_web_app\\\\uploads\")",
+      "Bash(xcopy:*)",
+      "Bash(if not exist \"E:\\\\loan_web_app\\\\wp-theme\\\\templates\" mkdir \"E:\\\\loan_web_app\\\\wp-theme\\\\templates\")",
+      "Bash(if not exist \"E:\\\\loan_web_app\\\\wp-theme\\\\admin\\\\pages\" mkdir \"E:\\\\loan_web_app\\\\wp-theme\\\\admin\\\\pages\")",
+      "Bash(if not exist \"E:\\\\loan_web_app\\\\wp-theme\\\\admin\\\\css\" mkdir \"E:\\\\loan_web_app\\\\wp-theme\\\\admin\\\\css\")",
+      "Bash(if not exist \"E:\\\\loan_web_app\\\\wp-theme\\\\admin\\\\js\" mkdir \"E:\\\\loan_web_app\\\\wp-theme\\\\admin\\\\js\")",
+      "Bash(if not exist \"E:\\\\loan_web_app\\\\wp-theme\\\\assets\\\\js\" mkdir \"E:\\\\loan_web_app\\\\wp-theme\\\\assets\\\\js\")",
+      "Bash(if exist \"E:\\\\loan_web_app\\\\storage\\\\backup\\\\core\" xcopy \"E:\\\\loan_web_app\\\\storage\\\\backup\\\\core\\\\*\" \"E:\\\\loan_web_app\\\\core\"\" /E /Y 2>nul && echo \"Core restored\" || echo \"Backup not found \")",
+      "Bash(if exist \"E:\\\\loan_web_app\\\\storage\\\\backup\\\\config\" xcopy \"E:\\\\loan_web_app\\\\storage\\\\backup\\\\config\\\\*\" \"E:\\\\loan_web_app\\\\config\"\" /E /Y 2>nul && echo \"Config restored\" || echo \"Backup not found \")",
+      "Bash(git -C \"E:\\\\loan_web_app\" checkout -- .)",
+      "Bash(cat:*)",
+      "Bash(php -l:*)",
+      "Bash(git remote add:*)",
+      "Bash(git branch:*)",
+      "Bash(git push:*)",
+      "Bash(git init:*)"
+    ]
+  }
+}

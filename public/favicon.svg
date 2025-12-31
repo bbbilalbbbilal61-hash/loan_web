@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+  <rect width="32" height="32" rx="4" fill="#0D6D4E"/>
+
+  <g transform="translate(16, 16)">
+    <!-- Foundation Icon -->
+    <path d="M -8 -5 L 0 -10 L 8 -5 L 8 8 L -8 8 Z"
+          fill="white"
+          opacity="0.9"/>
+
+    <!-- Windows -->
+    <rect x="-5" y="-2" width="3" height="3" fill="#0D6D4E"/>
+    <rect x="2" y="-2" width="3" height="3" fill="#0D6D4E"/>
+    <rect x="-5" y="2" width="3" height="3" fill="#0D6D4E"/>
+    <rect x="2" y="2" width="3" height="3" fill="#0D6D4E"/>
+
+    <!-- Door -->
+    <rect x="-1.5" y="4" width="3" height="4" fill="#FBC02D"/>
+  </g>
+</svg>

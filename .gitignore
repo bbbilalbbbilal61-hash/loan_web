@@ -1,0 +1,32 @@
+# Environment
+.env
+
+# Uploads
+public/uploads/documents/*
+!public/uploads/documents/.gitkeep
+
+# Logs
+storage/logs/*.log
+!storage/logs/.gitkeep
+
+# Cache
+storage/cache/*
+!storage/cache/.gitkeep
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Vendor (if using Composer)
+vendor/
+
+# Temp files
+*.tmp
+*.bak
+*~

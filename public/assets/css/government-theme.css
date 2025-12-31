@@ -1,0 +1,785 @@
+/**
+ * Government Theme CSS
+ * Matching Punjab Government Loan Form Design
+ * Reference: Punjab ACAG Application Form
+ */
+
+/* ========================================
+   CSS Variables (Color Palette)
+   ======================================== */
+:root {
+  /* Primary Colors - Extracted from Reference Image */
+  --primary-green: #0D6D4E;
+  --light-green: #4A9D7F;
+  --accent-green: #81C784;
+
+  /* Backgrounds */
+  --white: #FFFFFF;
+  --light-gray-bg: #F5F5F5;
+  --instruction-yellow: #FFF9C4;
+
+  /* Text Colors */
+  --text-dark: #212121;
+  --text-gray: #666666;
+  --text-light: #999999;
+
+  /* Borders */
+  --border-gray: #DDDDDD;
+  --border-light: #E0E0E0;
+
+  /* Status Colors */
+  --error-red: #D32F2F;
+  --success-green: #4CAF50;
+  --warning-yellow: #FBC02D;
+  --info-blue: #1976D2;
+}
+
+/* ========================================
+   Base Styles
+   ======================================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', 'Roboto', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--text-dark);
+  background-color: var(--light-gray-bg);
+}
+
+/* Urdu Font */
+body[data-lang="ur"] {
+  font-family: 'Noto Nastaliq Urdu', serif;
+  direction: rtl;
+}
+
+/* ========================================
+   Government Header
+   ======================================== */
+.government-header {
+  background: linear-gradient(135deg, var(--primary-green) 0%, #0A5A3F 100%);
+  color: var(--white);
+  padding: 1.5rem 0;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  overflow: visible;
+}
+
+.government-header .logo {
+  height: 60px;
+  width: auto;
+}
+
+.government-header .header-title {
+  font-size: 1.75rem;
+  font-weight: 600;
+  margin: 0;
+  line-height: 1.2;
+}
+
+.government-header .header-subtitle {
+  font-size: 0.95rem;
+  margin: 0;
+  opacity: 0.95;
+  font-weight: 400;
+}
+
+.government-header .language-switcher {
+  background: rgba(255, 255, 255, 0.15);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: var(--white);
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.government-header .language-switcher:hover {
+  background: rgba(255, 255, 255, 0.25);
+  color: var(--white);
+}
+
+/* ========================================
+   Main Container
+   ======================================== */
+.main-container {
+  max-width: 1200px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+  position: relative;
+  z-index: 1; /* Keep below header */
+}
+
+/* ========================================
+   Form Card (Government Style)
+   ======================================== */
+.form-card {
+  background: var(--white);
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  padding: 2rem;
+  margin-bottom: 2rem;
+  border: 1px solid var(--border-light);
+}
+
+.form-card-header {
+  border-bottom: 3px solid var(--primary-green);
+  padding-bottom: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.form-card-title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--primary-green);
+  margin: 0;
+}
+
+.form-card-subtitle {
+  font-size: 0.9rem;
+  color: var(--text-gray);
+  margin-top: 0.25rem;
+}
+
+/* ========================================
+   Instruction Banner (Yellow Alert)
+   ======================================== */
+.instruction-banner {
+  background: var(--instruction-yellow);
+  border-left: 4px solid var(--warning-yellow);
+  padding: 1rem 1.25rem;
+  margin-bottom: 1.5rem;
+  border-radius: 4px;
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+}
+
+.instruction-banner .icon {
+  color: #F57C00;
+  font-size: 1.25rem;
+  flex-shrink: 0;
+}
+
+.instruction-banner p {
+  margin: 0;
+  color: var(--text-dark);
+  font-size: 0.9rem;
+}
+
+/* ========================================
+   Section Divider (Dotted Line)
+   ======================================== */
+.section-divider {
+  border: none;
+  border-top: 2px dotted var(--border-gray);
+  margin: 2rem 0;
+}
+
+/* ========================================
+   Form Sections
+   ======================================== */
+.form-section {
+  margin-bottom: 2rem;
+}
+
+.section-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--primary-green);
+  margin-bottom: 1.25rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid var(--border-light);
+}
+
+/* ========================================
+   Form Groups & Labels
+   ======================================== */
+.form-group {
+  margin-bottom: 1.25rem;
+}
+
+.form-label {
+  display: block;
+  font-weight: 500;
+  margin-bottom: 0.5rem;
+  color: var(--text-dark);
+  font-size: 0.9rem;
+}
+
+.required {
+  color: var(--error-red);
+  margin-left: 4px;
+  font-weight: bold;
+}
+
+body[data-lang="ur"] .required {
+  margin-left: 0;
+  margin-right: 4px;
+}
+
+.help-text {
+  font-size: 0.8rem;
+  color: var(--text-gray);
+  margin-top: 0.25rem;
+  font-style: italic;
+}
+
+/* ========================================
+   Form Controls (Inputs, Selects, etc.)
+   ======================================== */
+.form-control {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid var(--border-gray);
+  border-radius: 4px;
+  font-size: 0.9rem;
+  transition: all 0.3s ease;
+  background-color: var(--white);
+}
+
+.form-control:focus {
+  outline: none;
+  border-color: var(--primary-green);
+  box-shadow: 0 0 0 3px rgba(13, 109, 78, 0.1);
+}
+
+.form-control:disabled {
+  background-color: #F5F5F5;
+  cursor: not-allowed;
+}
+
+.form-control::placeholder {
+  color: var(--text-light);
+  font-size: 0.85rem;
+}
+
+/* Select Dropdown */
+.form-select {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid var(--border-gray);
+  border-radius: 4px;
+  font-size: 0.9rem;
+  background-color: var(--white);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.form-select:focus {
+  outline: none;
+  border-color: var(--primary-green);
+  box-shadow: 0 0 0 3px rgba(13, 109, 78, 0.1);
+}
+
+/* Textarea */
+textarea.form-control {
+  min-height: 100px;
+  resize: vertical;
+}
+
+/* File Input */
+.form-file {
+  display: block;
+  width: 100%;
+}
+
+.form-file input[type="file"] {
+  width: 100%;
+  padding: 0.5rem;
+  border: 2px dashed var(--border-gray);
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.form-file input[type="file"]:hover {
+  border-color: var(--primary-green);
+  background-color: rgba(13, 109, 78, 0.02);
+}
+
+/* ========================================
+   Radio Buttons & Checkboxes
+   ======================================== */
+.form-check {
+  margin-bottom: 0.75rem;
+}
+
+.form-check-input {
+  width: 18px;
+  height: 18px;
+  margin-right: 0.5rem;
+  cursor: pointer;
+}
+
+body[data-lang="ur"] .form-check-input {
+  margin-right: 0;
+  margin-left: 0.5rem;
+}
+
+.form-check-label {
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+/* ========================================
+   Buttons
+   ======================================== */
+.btn {
+  padding: 0.75rem 2rem;
+  border-radius: 4px;
+  font-size: 0.95rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-decoration: none;
+  display: inline-block;
+  border: none;
+  text-align: center;
+}
+
+.btn-primary {
+  background: var(--primary-green);
+  color: var(--white);
+  border: 2px solid var(--primary-green);
+}
+
+.btn-primary:hover {
+  background: #0A5A3F;
+  border-color: #0A5A3F;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 8px rgba(13, 109, 78, 0.2);
+}
+
+.btn-secondary {
+  background: var(--white);
+  color: var(--primary-green);
+  border: 2px solid var(--primary-green);
+}
+
+.btn-secondary:hover {
+  background: var(--primary-green);
+  color: var(--white);
+}
+
+.btn-danger {
+  background: var(--error-red);
+  color: var(--white);
+  border: 2px solid var(--error-red);
+}
+
+.btn-danger:hover {
+  background: #B71C1C;
+  border-color: #B71C1C;
+}
+
+.btn-success {
+  background: var(--success-green);
+  color: var(--white);
+  border: 2px solid var(--success-green);
+}
+
+.btn-lg {
+  padding: 1rem 2.5rem;
+  font-size: 1.1rem;
+}
+
+.btn-sm {
+  padding: 0.5rem 1.25rem;
+  font-size: 0.85rem;
+}
+
+/* ========================================
+   Progress Steps (Multi-Step Forms)
+   ======================================== */
+.step-progress {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 2.5rem;
+  position: relative;
+  padding: 0 2rem;
+}
+
+.step-progress::before {
+  content: '';
+  position: absolute;
+  top: 20px;
+  left: 10%;
+  right: 10%;
+  height: 2px;
+  background: var(--border-gray);
+  z-index: 1;
+}
+
+.step-item {
+  position: relative;
+  text-align: center;
+  flex: 1;
+  z-index: 2;
+}
+
+.step-circle {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--white);
+  border: 3px solid var(--border-gray);
+  margin: 0 auto 0.75rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  font-size: 1rem;
+  color: var(--text-gray);
+  transition: all 0.3s ease;
+}
+
+.step-item.completed .step-circle {
+  background: var(--success-green);
+  border-color: var(--success-green);
+  color: var(--white);
+}
+
+.step-item.active .step-circle {
+  background: var(--primary-green);
+  border-color: var(--primary-green);
+  color: var(--white);
+  box-shadow: 0 0 0 4px rgba(13, 109, 78, 0.15);
+}
+
+.step-label {
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--text-gray);
+}
+
+.step-item.active .step-label {
+  color: var(--primary-green);
+  font-weight: 600;
+}
+
+.step-item.completed .step-label {
+  color: var(--success-green);
+}
+
+/* ========================================
+   Alerts & Messages
+   ======================================== */
+.alert {
+  padding: 1rem 1.25rem;
+  border-radius: 4px;
+  margin-bottom: 1.5rem;
+  border-left: 4px solid;
+}
+
+.alert-success {
+  background: #E8F5E9;
+  border-color: var(--success-green);
+  color: #1B5E20;
+}
+
+.alert-danger {
+  background: #FFEBEE;
+  border-color: var(--error-red);
+  color: #B71C1C;
+}
+
+.alert-warning {
+  background: #FFF9C4;
+  border-color: var(--warning-yellow);
+  color: #F57C00;
+}
+
+.alert-info {
+  background: #E3F2FD;
+  border-color: var(--info-blue);
+  color: #0D47A1;
+}
+
+/* ========================================
+   Tables
+   ======================================== */
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 1.5rem;
+}
+
+.table thead {
+  background: var(--light-gray-bg);
+}
+
+.table th {
+  padding: 1rem;
+  text-align: left;
+  font-weight: 600;
+  color: var(--primary-green);
+  border-bottom: 2px solid var(--border-gray);
+}
+
+body[data-lang="ur"] .table th {
+  text-align: right;
+}
+
+.table td {
+  padding: 1rem;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.table tbody tr:hover {
+  background: #FAFAFA;
+}
+
+/* ========================================
+   Cards
+   ======================================== */
+.card {
+  background: var(--white);
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+  margin-bottom: 1.5rem;
+  border: 1px solid var(--border-light);
+}
+
+.card-header {
+  background: var(--light-gray-bg);
+  padding: 1rem 1.5rem;
+  border-bottom: 1px solid var(--border-gray);
+  font-weight: 600;
+  color: var(--primary-green);
+}
+
+.card-body {
+  padding: 1.5rem;
+}
+
+.card-footer {
+  background: var(--light-gray-bg);
+  padding: 1rem 1.5rem;
+  border-top: 1px solid var(--border-gray);
+}
+
+/* ========================================
+   Badges
+   ======================================== */
+.badge {
+  display: inline-block;
+  padding: 0.35rem 0.75rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  border-radius: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.badge-pending {
+  background: #FFF9C4;
+  color: #F57C00;
+}
+
+.badge-approved {
+  background: #E8F5E9;
+  color: #2E7D32;
+}
+
+.badge-rejected {
+  background: #FFEBEE;
+  color: #C62828;
+}
+
+.badge-under-review {
+  background: #E3F2FD;
+  color: #1565C0;
+}
+
+/* ========================================
+   Footer
+   ======================================== */
+.footer {
+  background: var(--text-dark);
+  color: var(--white);
+  padding: 2rem 0;
+  margin-top: 4rem;
+  text-align: center;
+}
+
+.footer p {
+  margin: 0.5rem 0;
+  font-size: 0.9rem;
+}
+
+.footer a {
+  color: var(--light-green);
+  text-decoration: none;
+}
+
+.footer a:hover {
+  text-decoration: underline;
+}
+
+/* ========================================
+   Utility Classes
+   ======================================== */
+.text-center {
+  text-align: center;
+}
+
+.text-right {
+  text-align: right;
+}
+
+.text-left {
+  text-align: left;
+}
+
+.mt-1 {
+  margin-top: 0.5rem;
+}
+
+.mt-2 {
+  margin-top: 1rem;
+}
+
+.mt-3 {
+  margin-top: 1.5rem;
+}
+
+.mt-4 {
+  margin-top: 2rem;
+}
+
+.mb-1 {
+  margin-bottom: 0.5rem;
+}
+
+.mb-2 {
+  margin-bottom: 1rem;
+}
+
+.mb-3 {
+  margin-bottom: 1.5rem;
+}
+
+.mb-4 {
+  margin-bottom: 2rem;
+}
+
+.pt-1 {
+  padding-top: 0.5rem;
+}
+
+.pt-2 {
+  padding-top: 1rem;
+}
+
+.pt-3 {
+  padding-top: 1.5rem;
+}
+
+.pt-4 {
+  padding-top: 2rem;
+}
+
+.pb-1 {
+  padding-bottom: 0.5rem;
+}
+
+.pb-2 {
+  padding-bottom: 1rem;
+}
+
+.pb-3 {
+  padding-bottom: 1.5rem;
+}
+
+.pb-4 {
+  padding-bottom: 2rem;
+}
+
+/* ========================================
+   Loading Spinner
+   ======================================== */
+.spinner {
+  border: 3px solid var(--border-light);
+  border-top: 3px solid var(--primary-green);
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  animation: spin 1s linear infinite;
+  margin: 2rem auto;
+}
+
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+/* ========================================
+   Responsive Design
+   ======================================== */
+@media (max-width: 768px) {
+  .government-header .header-title {
+    font-size: 1.25rem;
+  }
+
+  .government-header .header-subtitle {
+    font-size: 0.8rem;
+  }
+
+  .form-card {
+    padding: 1.5rem;
+  }
+
+  .step-progress {
+    padding: 0;
+  }
+
+  .step-circle {
+    width: 32px;
+    height: 32px;
+    font-size: 0.85rem;
+  }
+
+  .step-label {
+    font-size: 0.75rem;
+  }
+}
+
+/* ========================================
+   Error States
+   ======================================== */
+.form-control.is-invalid {
+  border-color: var(--error-red);
+}
+
+.invalid-feedback {
+  display: block;
+  color: var(--error-red);
+  font-size: 0.8rem;
+  margin-top: 0.25rem;
+}
+
+.form-control.is-valid {
+  border-color: var(--success-green);
+}
+
+.valid-feedback {
+  display: block;
+  color: var(--success-green);
+  font-size: 0.8rem;
+  margin-top: 0.25rem;
+}

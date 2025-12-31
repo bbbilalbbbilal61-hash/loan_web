@@ -1,0 +1,109 @@
+/**
+ * White Header Theme Override
+ */
+
+/* White background header */
+.government-header {
+    background: #ffffff !important;
+    border-bottom: 2px solid #e0e0e0;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08) !important;
+    position: sticky !important;
+    top: 0 !important;
+    z-index: 1050 !important;
+    overflow: visible !important;
+}
+
+.government-header .container,
+.government-header .row,
+.government-header .col-auto {
+    overflow: visible !important;
+}
+
+.government-header .d-flex {
+    overflow: visible !important;
+}
+
+/* Dropdown styling */
+.government-header .dropdown-menu {
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    min-width: 220px;
+    margin-top: 8px;
+    background: #ffffff;
+    padding: 0.5rem 0;
+}
+
+.government-header .dropdown-item {
+    padding: 0.75rem 1.25rem;
+    transition: all 0.2s ease;
+    color: #333;
+    font-size: 14px;
+}
+
+.government-header .dropdown-item:hover {
+    background: #f0f9f6;
+    color: #0D6D4E;
+}
+
+.government-header .dropdown-item i {
+    width: 24px;
+    color: #0D6D4E;
+}
+
+.government-header .dropdown-item-text {
+    padding: 0.5rem 1.25rem;
+}
+
+/* Dark text color for visibility on white */
+.government-header .header-title {
+    color: #212121 !important;
+    text-shadow: none !important;
+}
+
+.government-header .header-subtitle {
+    color: #666666 !important;
+    opacity: 1 !important;
+}
+
+/* Language switcher with green border on white */
+.government-header .language-switcher {
+    background: transparent !important;
+    border: 2px solid #0D6D4E !important;
+    color: #0D6D4E !important;
+    font-weight: 600;
+}
+
+.government-header .language-switcher:hover {
+    background: #0D6D4E !important;
+    color: white !important;
+}
+
+/* Dropdown toggle on white background */
+.government-header .dropdown-toggle {
+    background: transparent !important;
+    border: 2px solid #0D6D4E !important;
+    color: #0D6D4E !important;
+    text-decoration: none !important;
+    cursor: pointer !important;
+}
+
+.government-header .dropdown-toggle::after {
+    margin-left: 0.5rem;
+}
+
+.government-header .dropdown-toggle:hover {
+    background: #0D6D4E !important;
+    color: white !important;
+}
+
+/* Logo styling for white background */
+.header-logo {
+    filter: none;
+    -webkit-filter: none;
+}
+
+/* Add subtle shadow to logo on white background */
+.header-logo {
+    filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.1));
+}
